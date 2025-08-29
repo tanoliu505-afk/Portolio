@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usman Zahoor | Front-End Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Usman Zahoor</div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Usman Zahoor</h1>
+                <h2 class="hero-subtitle">Front-End Developer</h2>
+                <p class="hero-description">I create beautiful, responsive websites that deliver exceptional user experiences.</p>
+                <a href="#contact" class="cta-button">Get in Touch</a>
+            </div>
+            <div class="hero-image">
+                <img src="my.jpg" alt="Usman Zahoor">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about" data-animate >
+        <div class="container">
+            <h2 class="section-title" data-animate class="delay-1">About Me</h2>
+            <div class="about-content">
+                <div class="about-text" data-animate class="delay-1">
+                    <p>Hello! I'm Usman, a passionate front-end developer with 3 years of experience creating responsive and user-friendly websites.</p>
+                    <p>I specialize in HTML, CSS, JavaScript, and React, and I'm constantly learning new technologies to improve my skills.</p>
+                    <p>When I'm not coding, you can find me hiking, reading tech blogs, or experimenting with new photography techniques.</p>
+                </div>
+                <div class="about-image" data-animate class="delay-1">
+                    <img src="usma.jpg" alt="About me">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title" data-animate class="delay-2"> My Skills</h2>
+            <div class="skills-container" data-animate class="delay-2">
+                <div class="skill">
+                    <div class="skill-info">
+                        <span>HTML/CSS</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress html-css"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info">
+                        <span>JavaScript</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress javascript"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info">
+                        <span>React</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress react"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info">
+                        <span>UI/UX Design</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress ui-ux"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container" data-animate class="delay-3">
+            <h2 class="section-title">My Projects</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="Capture.JPG" alt="Biit Website">
+                    </div>
+                    <div class="project-info">
+                        <h3>BIIT Website</h3>
+                        <p>A frontend BIIT site for my institute built using HTML, CSS, and JavaScript. Responsive and clean UI.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/tanoliu505-afk/Biit-Website" target="_blank" class="btn">GitHub</a>
+                            <a href="https://688b953b32da3dd08d5abff1--polite-mermaid-503bef.netlify.app/" target="_blank" class="btn">Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="design">
+                    <div class="project-image">
+                   <img src="services.JPG" alt="Creative Web Services" class="project-image">
+                   </div>
+                    <div class="project-info">
+                        <h3>Creative Web Services</h3>
+                        <p>An animated frontend for my services provider with responsive design.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/tanoliu505-afk/My-Task-2/blob/main/Index.html" target="_blank" class="btn">GitHub</a>
+                            <a href="https://endearing-otter-76c3c9.netlify.app/" target="_blank" class="btn">Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="design">
+                    <div class="project-image">
+                        <img src="product.JPG" alt="Tproduct">
+                    </div>
+                    <div class="project-info">
+                        <h3>Product Frontend</h3>
+                        <p>In this I designed my product web development prices only frontend Design.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/tanoliu505-afk/Task-4" target="_blank" class="btn">GitHub</a>
+                            <a href="https://unrivaled-lebkuchen-4b6a97.netlify.app/" target="_blank" class="btn">Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container" data-animate class="delay-4">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's talk about your project</h3>
+                    <p>Feel free to reach out if you're looking for a developer, have a question, or just want to connect.</p>
+                    <div class="contact-details">
+                        <p><i class="fas fa-envelope"></i> usmanzahoor50512@gmail.com</p>
+                        <p><i class="fas fa-phone"></i> +923141595442</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Rawalpindi,Pakistan</p>
+                    </div>
+                    <div class="social-links">
+                         <a href="https://instagram.com/usmanzahoor505" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/share/1CZWJvy3Do/" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.linkedin.com/in/usman-zahoor-14ba27318" target="_blank"><i class="fab fa-linkedin"></i></a>
+                     </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" data-animate class="delay-5">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>John Doe</h3>
+                    <p>Front-End Developer</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to my newsletter for the latest updates.</p>
+                    <form>
+                        <input type="email" placeholder="Your Email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Usman Zahoor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
